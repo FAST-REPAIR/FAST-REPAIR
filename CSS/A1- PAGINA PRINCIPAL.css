@@ -1,0 +1,231 @@
+/* Sección principal con degradado suave */
+.hero-principal {
+    background: linear-gradient(180deg, #eef4fc 0%, #f8fafc 100%);
+    min-height: calc(100vh - 140px); /* Llena bien la pantalla sin dejar espacios vacíos */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+     background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.61), rgba(255, 255, 255, 0.80)),
+    url("../imagenes/fondo.jpeg"); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-contenido {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Etiqueta superior de trayectoria */
+.badge-trayectoria {
+    background-color: rgba(255, 151, 39, 0.15);
+    color: #d97706;
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    padding: 8px 18px;
+    border-radius: 25px;
+    display: inline-block;
+    margin-bottom: 18px;
+}
+
+/* Título principal */
+.hero-contenido h1 {
+    font-size: 38px;
+    font-weight: 900;
+    color: #1c2d57;
+    margin: 0 0 30px 0;
+    line-height: 1.2;
+}
+
+/* Marco elegante para tu imagen Logo.jpg */
+.contenedor-logo-hero {
+    background-color: #ffffff00;
+    display: inline-block;
+    padding: 25px 40px;
+    border-radius: 16px;
+    box-shadow: none;
+    border: none;
+    margin-bottom: 30px;
+}
+
+.contenedor-logo-hero img {
+    width: 750px;
+    max-width: 90%;
+    height: auto;
+    display: block;
+}
+
+/* Lema descriptivo */
+.lema-principal {
+    font-size: 19px;
+    color: #4a5568;
+    line-height: 1.7;
+    max-width: 750px;
+    margin: 0 auto 35px auto;
+    font-weight: 500;
+}
+
+/* Botones de acción principales */
+.hero-botones {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.btn-principal {
+    background-color: rgb(255, 151, 39);
+    color: #1c2d57;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 16px;
+    padding: 15px 32px;
+    border-radius: 10px;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 14px rgba(255, 151, 39, 0.35);
+}
+
+.btn-principal:hover {
+    background-color: #f58a14;
+    transform: translateY(-3px);
+}
+
+.btn-secundario {
+    background-color: #1c2d57;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 15px 32px;
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+.btn-secundario:hover {
+    background-color: #2a4382;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(28, 45, 87, 0.25);
+}
+.hero-nosotros {
+    background: linear-gradient(180deg, #eef4fc 0%, #f8fafc 100%);
+    text-align: center;
+    padding: 50px 20px 35px 20px;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 45px;
+}
+
+.etiqueta-superior {
+    background-color: rgba(255, 151, 39, 0.15);
+    color: #d97706;
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.hero-nosotros h1 {
+    font-size: 40px;
+    font-weight: 900;
+    color: #1c2d57;
+    margin: 0 0 10px 0;
+}
+
+.hero-nosotros p {
+    font-size: 17px;
+    color: #4a5568;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Cuadrícula que pone Misión y Visión lado a lado */
+.grid-nosotros {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto 50px auto;
+    padding: 0 20px;
+}
+
+/* Diseño de cada tarjeta */
+.tarjeta-mv {
+    background-color: #ffffff;
+    border-top: 5px solid #1c2d57; /* Borde superior azul marino */
+    border-radius: 14px;
+    padding: 35px 30px;
+    box-shadow: 0 8px 24px rgba(28, 45, 87, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Borde superior naranja para diferenciar la Visión */
+.tarjeta-mv.vision {
+    border-top-color: rgb(255, 151, 39);
+}
+
+.tarjeta-mv:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(28, 45, 87, 0.12);
+}
+
+.icono-mv {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.tarjeta-mv h2 {
+    font-size: 26px;
+    font-weight: 800;
+    color: #1c2d57;
+    margin: 0 0 15px 0;
+}
+
+.tarjeta-mv p {
+    font-size: 16px;
+    line-height: 1.75;
+    color: #4a5568;
+    margin: 0;
+    text-align: justify;
+}
+.Menu {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 cuadros en fila (cambia el 4 por un 2 si los quieres 2x2) */
+    gap: 15px;
+    max-width: 90%;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+/* Diseño de cada cuadro tipo botón */
+.Boton-cuadro {
+    display: flex;
+    align-items:center;
+    justify-content:center;
+    text-align: center;
+    text-decoration: none; /* Quita el subrayado típico de los enlaces */
+    background-color: #dce5ebd3;
+    color: #333333;
+    border: 2px solid #17089cc0;
+    border-radius: 20px;
+    padding: 30px 20px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Efecto al pasar el mouse por encima */
+.Boton-cuadro:hover {
+    background-color: #080749;
+    color: #ffffff;
+    transform: translateY(-4px); /* Sube un poco el cuadro */
+    box-shadow: 0 8px 15px rgba(0, 123, 255, 0.3);
+}

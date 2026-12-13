@@ -1,0 +1,95 @@
+.cta {
+    text-decoration: none;
+    color: rgb(4, 4, 104);
+    background-color: rgb(255, 151, 39);
+    padding: 7px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+body {
+    font-family: 'Inter', sans-serif; 
+    margin: 0;                    
+    padding: 0;                      
+    background-color: #f8fafc;       
+    color: #2d3748;                   
+    line-height: 1.6;                 
+}
+.header-principal {
+    background-color: #1c2d57;       
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); 
+    position: sticky;                
+    top: 0;                         
+    z-index: 1000;                   
+}
+
+.nav-container {
+    max-width: 96%;               
+    margin: 0 auto;                   
+    display: flex;                    
+    justify-content: space-between;  
+    align-items: center;              
+    padding: 15 25px;
+    font-size: 20px;                 
+}
+.logo {
+    background:linear-gradient(45deg, rgb(255, 151, 39),rgb(64, 140, 226));                   
+    -webkit-backface-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color:transparent;
+    font-weight: 700;               
+    font-size: 2.2rem;
+    text-decoration: none;               
+}
+
+nav ul {
+    list-style-type: none;           
+    margin: 0;                       
+    padding: 0;                     
+    display: flex;                   
+}
+
+nav ul li a {
+    display: block;                   
+    color: #fc9652;                   
+    text-align: center;             
+    padding: 18px 20px;              
+    text-decoration: none;            
+    font-weight: 600;              
+    transition: background 0.3s;      
+}
+
+nav ul li a:hover {
+    background-color: #334155;       
+    color: rgb(64, 140, 226);                  
+}
+
+.contenedor-principal {
+    max-width: 1000px;               
+    margin: 40px auto;              
+    padding: 0 20px;                 
+}
+
+.flex-container {
+    margin-top: 15px;                 
+}
+.volver-inicio a {
+    color: #718096;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.volver-inicio a:hover {
+    color: #1c2d57;
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #1c2d57;        
+    color: rgb(255, 151, 39);                  
+    text-align: center;             
+    padding: 30px 20px;             
+    border-top: 4px solid #0ea5e9;    
+}

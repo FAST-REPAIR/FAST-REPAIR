@@ -1,0 +1,120 @@
+h1 {
+    font-size: 42px;
+    font-weight: 900;
+    color: #1c2d57;
+    margin: 0 0 12px 0;
+    letter-spacing: 1px;
+}
+.etiqueta-superior {
+    background-color: rgba(255, 151, 39, 0.15);
+    color: #d97706;
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+/* Encabezado superior igual al resto de tus páginas */
+.hero-catalogo {
+    background: linear-gradient(180deg, #eef4fc 0%, #f8fafc 100%);
+    text-align: center;
+    padding: 50px 20px 35px 20px;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 40px;
+}
+
+.hero-catalogo h1 {
+    font-size: 40px;
+    font-weight: 900;
+    color: #1c2d57;
+    margin: 0 0 10px 0;
+}
+
+.hero-catalogo p {
+    font-size: 17px;
+    color: #4a5568;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Contenedor que centra la tabla y le da sombra y esquinas redondeadas */
+.contenedor-tabla {
+    max-width: 1050px;
+    margin: 0 auto 50px auto;
+    padding: 0 20px;
+}
+
+.tabla-catalogo {
+    width: 100%;
+    border-collapse: collapse; /* Elimina el doble borde antiguo */
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden; /* Necesario para que las esquinas de arriba se redondeen */
+    box-shadow: 0 8px 24px rgba(28, 45, 87, 0.08);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Encabezado azul marino con línea naranja abajo */
+.tabla-catalogo thead {
+    background-color: #1c2d57;
+    color: #ffffff;
+    border-bottom: 4px solid rgb(255, 151, 39);
+}
+
+.tabla-catalogo th {
+    padding: 18px 20px;
+    text-align: left;
+    font-size: 15px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+/* Celdas del cuerpo */
+.tabla-catalogo td {
+    padding: 20px;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: middle;
+    color: #334155;
+    font-size: 15px;
+}
+
+/* Color suave alternado en las filas pares para facilitar la lectura */
+.tabla-catalogo tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+/* Efecto sutil al pasar el mouse por una fila */
+.tabla-catalogo tbody tr:hover {
+    background-color: #eef4fc;
+}
+
+/* Destacar nombre del producto y marca */
+.col-producto {
+    font-weight: 800;
+    color: #1c2d57;
+    font-size: 16px;
+    width: 24%;
+}
+
+.col-marca {
+    font-weight: 600;
+    color: #475569;
+    width: 24%;
+}
+
+/* Lista de características con viñetas naranjas */
+.tabla-catalogo ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.tabla-catalogo li {
+    margin-bottom: 6px;
+    line-height: 1.5;
+}
+
+.tabla-catalogo li::marker {
+    color: rgb(255, 151, 39);
+}

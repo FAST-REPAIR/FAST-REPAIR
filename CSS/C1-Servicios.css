@@ -1,0 +1,311 @@
+/* Título "Nuestros Servicios Especializados" moderno */
+.titulo-seccion {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: #1a202c;
+    text-align: center;
+    margin: 50px auto 30px auto;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+/* Línea azul corta y elegante debajo del título */
+.titulo-seccion::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90px;
+    height: 4px;
+    background-color: #007bff;
+    border-radius: 2px;
+}
+.hero-servicios {
+    background: linear-gradient(180deg, #eef4fc 0%, #f8fafc 100%);
+    text-align: center;
+    padding: 55px 20px 35px 20px;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 30px;
+}
+
+/* Pequeña pastilla naranja arriba del título */
+.etiqueta-superior {
+    background-color: rgba(255, 151, 39, 0.15);
+    color: #d97706;
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+/* Título principal "SERVICIOS" */
+.hero-servicios h1 {
+    font-size: 42px;
+    font-weight: 900;
+    color: #1c2d57;
+    margin: 0 0 12px 0;
+    letter-spacing: 1px;
+}
+
+/* Subtítulo */
+.hero-servicios h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #2d3748;
+    max-width: 750px;
+    margin: 0 auto 15px auto;
+}
+
+/* Descripción */
+.hero-servicios p {
+    font-size: 17px;
+    color: #4a5568;
+    max-width: 680px;
+    margin: 0 auto 30px auto;
+    line-height: 1.6;
+}
+
+/* Contenedor de las marcas */
+.marcas-badge {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Cada marca como una etiqueta elegante */
+.marcas-badge span {
+    background-color: #ffffff;
+    color: #1c2d57;
+    border: 1px solid #cbd5e1;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.columna-porcentaje {
+    width: 27%;                       /* width: Cada columna ocupa exactamente el 48% del ancho total */
+    float:left;                      /* float: Posiciona las columnas flotando una al lado de la otra */
+    background-color: #f8fafc;        /* background-color: Fondo suave diferenciador */
+    padding: 20px;                    /* padding: Espacio interior cómodo */
+    box-sizing: border-box;           /* box-sizing: Incluye el padding y bordes dentro del cálculo del ancho total */
+    border-radius: 8px;               /* border-radius: Redondea los bordes de los bloques */
+    border: 1px solid #e2e8f0;        /* border: Dibuja un borde fino alrededor de cada columna */
+}
+.columna-porcentaje1 {
+    width: 45.5%;                       /* width: Cada columna ocupa exactamente el 48% del ancho total */
+    float:left;                      /* float: Posiciona las columnas flotando una al lado de la otra */
+    background-color: #f8fafc;        /* background-color: Fondo suave diferenciador */
+    padding: 20px;                    /* padding: Espacio interior cómodo */
+    box-sizing: border-box;           /* box-sizing: Incluye el padding y bordes dentro del cálculo del ancho total */
+    border-radius: 8px;               /* border-radius: Redondea los bordes de los bloques */
+    border: 1px solid #e2e8f0;        /* border: Dibuja un borde fino alrededor de cada columna */
+}
+.columna-porcentaje:first-child {
+    margin-right: 4%;                 /* margin-right: Crea una separación del 4% entre la primera y segunda columna */
+}
+.imagen-servicios{
+    width: 100%;                      /* width: Hace que la imagen se adapte al 100% del ancho de su columna */
+    height: auto;                     /* height: Mantiene la proporción original de la imagen automáticamente */
+    border-radius: 6px;               /* border-radius: Redondea las esquinas de la fotografía */
+    margin-top: 10px;                 /* margin-top: Separa la imagen del texto superior dentro de la tarjeta */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* box-shadow: Añade una sombra sutil a la imagen */
+}
+.imagen-servicios2{
+    width: 100%;                      /* width: Hace que la imagen se adapte al 100% del ancho de su columna */
+    height: auto;                     /* height: Mantiene la proporción original de la imagen automáticamente */
+    border-radius: 6px;               /* border-radius: Redondea las esquinas de la fotografía */
+    margin-top: 10px;                 /* margin-top: Separa la imagen del texto superior dentro de la tarjeta */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* box-shadow: Añade una sombra sutil a la imagen */
+}
+/* Hace que al hacer clic baje suavemente en lugar de dar un salto brusco */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Contenedor que acomoda los 4 cuadros */
+.Menu {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 cuadros en fila (cambia el 4 por un 2 si los quieres 2x2) */
+    gap: 15px;
+    max-width: 1500px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+/* Diseño de cada cuadro tipo botón */
+.Boton-cuadro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    text-decoration: none; /* Quita el subrayado típico de los enlaces */
+    background-color: #d5e0f0;
+    color: #333333;
+    border: 2px solid #007bff;
+    border-radius: 10px;
+    padding: 20px 15px;
+    font-weight: bold;
+    font-size: 25px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Efecto al pasar el mouse por encima */
+.Boton-cuadro:hover {
+    background-color: #007bff;
+    color: #ffffff;
+    transform: translateY(-4px); /* Sube un poco el cuadro */
+    box-shadow: 0 8px 15px rgba(0, 123, 255, 0.3);
+}
+/* Contenedor principal que divide en 2 lados */
+.detalle-servicio {
+    display: flex;
+    align-items: center; /* Centra verticalmente el texto respecto a la foto */
+    justify-content: space-between;
+    gap: 30px; /* Espacio entre el texto y la imagen */
+    max-width: 1000px;
+    margin: 50px auto; /* Separa cada sección de servicio hacia arriba y abajo */
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Lado del texto (ocupa más espacio) */
+.detalle-texto {
+    flex: 1.5; 
+}
+
+.detalle-texto h3 {
+    margin-top: 0;
+    color: #0056b3;
+}
+
+/* Lado de la imagen */
+.detalle-imagen {
+    flex: 1;
+    text-align: center;
+}
+
+.detalle-imagen img {
+    width: 100%;
+    max-width: 380px; /* Evita que la foto se haga gigante */
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* Mejora general de los párrafos dentro de la tarjeta */
+.detalle-texto p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    line-height: 1.7; /* Da más aire entre líneas para que no se vea apretado */
+    color: #4a5568; /* Gris oscuro elegante (cansa menos la vista que el negro puro) */
+    margin-bottom: 16px;
+}
+
+/* Destaca el primer párrafo (la introducción) */
+.detalle-texto p:first-of-type {
+    font-size: 22px;
+    font-weight: 500;
+    color: #1a202c;
+    border-left: 4px solid #007bff; /* Línea azul decorativa a la izquierda */
+    padding-left: 14px;
+    margin-bottom: 22px;
+}
+
+/* Da estilo a las etiquetas en negrita ("Servicios incluidos:", "Ideal para:") */
+.detalle-texto b {
+    color: #0056b3; /* Azul corporativo */
+    font-weight: 700;
+}
+/* Estilo moderno para el título del servicio */
+h3.detalle-servicio {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 26px; /* Letra más grande y con presencia */
+    font-weight: 800;
+    color: #004085; /* Azul oscuro elegante */
+    background: linear-gradient(90deg, #f0f7ff 0%, #ffffff 100%); /* Degradado suave */
+    border-left: 6px solid #007bff; /* Franja azul gruesa a la izquierda */
+    padding: 18px 25px;
+    border-radius: 10px;
+    letter-spacing: 0.3px; /* Separa un poquito las letras para que respiren */
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.1);
+}
+.banner-contacto {
+    background-color: #ffffff;
+    border-top: 4px solid #1c2d57;
+    border-radius: 12px;
+    max-width: 900px;
+    margin: 60px auto 40px auto;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.banner-contacto h3 {
+    color: #1c2d57;
+    font-size: 26px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.banner-contacto p {
+    color: #4a5568;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.botones-finales {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+/* Botón naranja igual al del menú superior */
+.btn-naranja {
+    background-color: rgb(255, 151, 39);
+    color: #1c2d57;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-naranja:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 151, 39, 0.4);
+}
+
+/* Botón secundario elegante */
+.btn-borde {
+    background-color: transparent;
+    color: #1c2d57;
+    border: 2px solid #1c2d57;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.2s;
+}
+
+.btn-borde:hover {
+    background-color: #1c2d57;
+    color: #ffffff;
+}
+

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang = "es">
+    <head>
+        <title> Fast Repair C.A. </title>
+        <meta charset = "utf-8">
+        <link rel="stylesheet" href="CSS/Bases Generales.css">
+        <link rel="stylesheet" href="CSS/F1-Formulario.css">
+    </head>
+    <body>
+        <header class="header-principal">
+        <div class="nav-container">
+            <a href="Index.html" class="logo"> Fast Repair C.A.</a>
+            <nav>
+                <ul>
+                <li><a href = "B-NOSOTROS.html"> Nosotros</a></li>  
+                <li><a href = "C-SERVICIOS.html"> Servicios </a></li> 
+                <li><a href = "D-CATALOGO.html"> Catalogo </a></li>   
+                <li><a href = "E-CONTACTOS.html"> Contactos </a></li> 
+                </ul> 
+            </nav>
+            <a href="F-FORMULARIO.html" class="cta"> Formulario </a>
+        </div>
+        </header>
+        <section class="hero-formulario">
+            <span class="etiqueta-superior">SOLICITUD DE SERVICIO</span>
+                <h1>FORMULARIO</h1>
+                <p>Completa tus datos y nos pondremos en contacto contigo a la brevedad.</p>
+        </section>
+    
+<div class="contenedor-formulario">
+    <form class="tarjeta-form">
+        <!-- Fila doble para Nombre y Apellido -->
+        <div class="grupo-campo">
+            <label for="nombre">Nombre y Apellido</label>
+            <div class="fila-doble">
+                <input type="text" id="nombre" placeholder="Primer Nombre" required>
+                <input type="text" id="apellido" placeholder="Primer Apellido" required>
+            </div>
+        </div>
+
+        <!-- Cédula -->
+        <div class="grupo-campo">
+            <label for="cedula">Cédula de Identidad</label>
+            <input type="text" id="cedula" placeholder="Ej.: V30000000" required>
+        </div>
+
+        <!-- Teléfono -->
+        <div class="grupo-campo">
+            <label for="contacto">Teléfono</label>
+            <input type="tel" id="contacto" placeholder="+58 / (0412) 000-0000" required>
+        </div>
+
+        <!-- Tipo de Servicio -->
+        <div class="grupo-campo">
+            <label for="servicio">Tipo de Servicio</label>
+            <select id="servicio">
+                <option value="Mantenimiento">Mantenimiento y Gestión de Servidores de Alto Rendimiento</option>
+                <option value="Soporte Tecnico">Soporte Técnico Especializado para Computadores</option>
+                <option value="Impresora">Soporte e Instalación de Equipos de Impresión Multifuncionales</option>
+                <option value="Venta y Asesoria">Venta y Asesoría en Componentes e Infraestructura de Red</option>
+            </select>
+        </div>
+
+        <!-- Nivel de Urgencia -->
+        <div class="grupo-campo">
+            <label>Nivel de Urgencia</label>
+            <div class="opciones-urgencia">
+                <label class="opcion-radio">
+                    <input type="radio" id="normal" name="urgencia" value="normal" checked>
+                    <span>Normal</span>
+                </label>
+                <label class="opcion-radio">
+                    <input type="radio" id="urgente" name="urgencia" value="urgente">
+                    <span>Urgente</span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Especificaciones -->
+        <div class="grupo-campo">
+            <label for="mensaje">Especificaciones</label>
+            <textarea id="mensaje" rows="4" placeholder="Especifica el tipo de servicio requerido..."></textarea>
+        </div>
+
+        <!-- Botón de envío -->
+        <button type="submit" class="btn-enviar">Enviar Solicitud</button>
+    </form>
+</div>
+        <hr>
+        <center><div class="volver-inicio">
+        <a href="Index.html">← Volver a la Página Principal</a>
+        </div></center>
+        <footer>  
+            <div class="footer-content">
+                <p>&copy; 2026 - Sitio web Informativo de la empresa Fast Repair C.A.</p>
+            </div>
+        </footer>  
+    </body>
+</html>

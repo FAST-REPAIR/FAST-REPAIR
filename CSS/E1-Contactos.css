@@ -1,0 +1,115 @@
+/* Encabezado superior igual al de Servicios */
+.hero-contactos {
+    background: linear-gradient(180deg, #eef4fc 0%, #f8fafc 100%);
+    text-align: center;
+    padding: 50px 20px 35px 20px;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 40px;
+}
+
+.etiqueta-superior {
+    background-color: rgba(255, 151, 39, 0.15);
+    color: #d97706;
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.hero-contactos h1 {
+    font-size: 40px;
+    font-weight: 900;
+    color: #1c2d57;
+    margin: 0 0 10px 0;
+}
+
+.hero-contactos p {
+    font-size: 17px;
+    color: #4a5568;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Cuadrícula de 4 tarjetas lado a lado */
+.grid-contactos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    max-width: 1200px;
+    margin: 0 auto 50px auto;
+    padding: 0 20px;
+}
+
+/* Diseño de cada tarjeta clicable */
+.tarjeta-contacto {
+    background-color: #ffffff;
+    border: 2px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 30px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.tarjeta-contacto:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(28, 45, 87, 0.12);
+    border-color: #1c2d57;
+}
+
+/* Tamaño uniforme para los 4 íconos */
+.tarjeta-contacto img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    margin-bottom: 18px;
+    border-radius: 14px;
+}
+
+.tarjeta-contacto h2 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #1c2d57;
+    margin: 0 0 8px 0;
+}
+
+.tarjeta-contacto p {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0 0 20px 0;
+    word-break: break-word; /* Evita que el correo largo se salga de la tarjeta */
+}
+
+/* Botón interior de cada tarjeta */
+.btn-accion {
+    background-color: #f1f5f9;
+    color: #1c2d57;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    width: 80%;
+    transition: all 0.2s ease;
+}
+
+/* Colores personalizados al pasar el mouse según la red */
+.tarjeta-contacto.whatsapp:hover { border-color: #25D366; }
+.tarjeta-contacto.whatsapp:hover .btn-accion { background-color: #25D366; color: #ffffff; }
+
+.tarjeta-contacto.instagram:hover { border-color: #E1306C; }
+.tarjeta-contacto.instagram:hover .btn-accion { background-color: #E1306C; color: #ffffff; }
+
+.tarjeta-contacto.correo:hover { border-color: #EA4335; }
+.tarjeta-contacto.correo:hover .btn-accion { background-color: #EA4335; color: #ffffff; }
+
+.tarjeta-contacto.ubicacion:hover { border-color: rgb(255, 151, 39); }
+.tarjeta-contacto.ubicacion:hover .btn-accion { background-color: rgb(255, 151, 39); color: #1c2d57; }
+

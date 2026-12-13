@@ -1,0 +1,86 @@
+/* Encabezado superior igual al de Servicios, Catálogo y Contactos */
+.hero-nosotros {
+    background: linear-gradient(180deg, #eef4fc 0%, #f8fafc 100%);
+    text-align: center;
+    padding: 50px 20px 35px 20px;
+    border-bottom: 1px solid #8aa5c9;
+    margin-bottom: 45px;
+}
+
+.etiqueta-superior {
+    background-color: rgba(255, 151, 39, 0.15);
+    color: #d97706;
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.hero-nosotros h1 {
+    font-size: 40px;
+    font-weight: 900;
+    color: #1c2d57;
+    margin: 0 0 10px 0;
+}
+
+.hero-nosotros p {
+    font-size: 17px;
+    color: #4a5568;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Cuadrícula que pone Misión y Visión lado a lado */
+.grid-nosotros {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto 50px auto;
+    padding: 0 20px;
+}
+
+/* Diseño de cada tarjeta */
+.tarjeta-mv {
+    background-color: #ffffff;
+    border-top: 5px solid #1c2d57; /* Borde superior azul marino */
+    border-radius: 14px;
+    padding: 35px 30px;
+    box-shadow: 0 8px 24px rgba(28, 45, 87, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Borde superior naranja para diferenciar la Visión */
+.tarjeta-mv.vision {
+    border-top-color: rgb(255, 151, 39);
+}
+
+.tarjeta-mv:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(28, 45, 87, 0.12);
+}
+
+.icono-mv {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.tarjeta-mv h2 {
+    font-size: 26px;
+    font-weight: 800;
+    color: #1c2d57;
+    margin: 0 0 15px 0;
+}
+
+.tarjeta-mv p {
+    font-size: 16px;
+    line-height: 1.75;
+    color: #4a5568;
+    margin: 0;
+    text-align: justify;
+}
+

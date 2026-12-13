@@ -1,0 +1,151 @@
+/* Encabezado superior igual al resto de tu sitio web */
+.hero-formulario {
+    background: linear-gradient(180deg, #eef4fc 0%, #f8fafc 100%);
+    text-align: center;
+    padding: 50px 20px 35px 20px;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 40px;
+}
+
+.etiqueta-superior {
+    background-color: rgba(255, 151, 39, 0.15);
+    color: #d97706;
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.hero-formulario h1 {
+    font-size: 40px;
+    font-weight: 900;
+    color: #1c2d57;
+    margin: 0 0 10px 0;
+}
+
+.hero-formulario p {
+    font-size: 17px;
+    color: #4a5568;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Tarjeta centrada del formulario */
+.contenedor-formulario {
+    max-width: 650px;
+    margin: 0 auto 45px auto;
+    padding: 0 20px;
+}
+
+.tarjeta-form {
+    background-color: #ffffff;
+    border-top: 5px solid #1c2d57;
+    border-radius: 14px;
+    padding: 35px 40px;
+    box-shadow: 0 10px 28px rgba(28, 45, 87, 0.08);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Espaciado y etiquetas de cada campo */
+.grupo-campo {
+    margin-bottom: 22px;
+    text-align: left;
+}
+
+.grupo-campo > label {
+    display: block;
+    font-weight: 700;
+    color: #1c2d57;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* Nombre y Apellido lado a lado */
+.fila-doble {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+/* Estilo moderno para inputs, select y textarea */
+.tarjeta-form input[type="text"],
+.tarjeta-form input[type="tel"],
+.tarjeta-form select,
+.tarjeta-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    color: #1e293b;
+    background-color: #f8fafc;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+/* Efecto iluminado al hacer clic dentro de un campo */
+.tarjeta-form input:focus,
+.tarjeta-form select:focus,
+.tarjeta-form textarea:focus {
+    outline: none;
+    border-color: #1c2d57;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(28, 45, 87, 0.12);
+}
+
+/* Botones de selección Normal / Urgente como pastillas */
+.opciones-urgencia {
+    display: flex;
+    gap: 15px;
+}
+
+.opcion-radio {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #f8fafc;
+    border: 1.5px solid #cbd5e1;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #334155;
+    transition: all 0.2s ease;
+}
+
+.opcion-radio:hover {
+    border-color: #1c2d57;
+    background-color: #eef4fc;
+}
+
+.opcion-radio input[type="radio"] {
+    accent-color: rgb(255, 151, 39);
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+/* Botón principal naranja de enviar */
+.btn-enviar {
+    width: 100%;
+    background-color: rgb(255, 151, 39);
+    color: #1c2d57;
+    font-weight: 800;
+    font-size: 17px;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: all 0.2s ease;
+}
+
+.btn-enviar:hover {
+    background-color: #f58a14;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(255, 151, 39, 0.35);
+}
